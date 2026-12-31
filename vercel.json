@@ -1,0 +1,8 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "rewrites": [
+    { "source": "/walkthrough/irondale", "destination": "https://irondale.avanza.homes/walkthrough/irondale" },
+    { "source": "/assets/:path*", "destination": "https://irondale.avanza.homes/assets/:path*" },
+    { "source": "/__l5e/:path*", "destination": "https://irondale.avanza.homes/__l5e/:path*" }
+  ]
+}
